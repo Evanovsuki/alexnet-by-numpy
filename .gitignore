@@ -46,6 +46,9 @@ coursework/
 Qwen.md
 DETAILED_DOC.md
 
+# Dataset - users should download separately
+Fashion_MNIST/
+
 # Keep these key result images in root (tracked by git)
 !best_*.png
 !confusion_matrix_e*.png
